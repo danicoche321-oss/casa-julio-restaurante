@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Restaurante Casa Julio - Cocina mallorquina auténtica en el corazón de Palma. Más de 4.000 reseñas. Menú del día desde 10€. Reserva tu mesa hoy." />
+  <title>Casa Julio · Restaurante Mallorquín en Palma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-main">Casa Julio</span>
+        <span class="logo-sub">Restaurante · Palma</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#menu" class="nav-link">Menú</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        <li><a href="#reservas" class="nav-btn" id="reservaNavBtn">Reservar Mesa</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <img src="hero.png" alt="Interior del Restaurante Casa Julio" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">&#10022; Cocina Mallorquina Auténtica &#10022;</div>
+      <h1 class="hero-title">Restaurante<br /><em>Casa Julio</em></h1>
+      <p class="hero-subtitle">Tradición, sabor y hospitalidad desde el corazón de Palma.<br />Más de 4.000 reseñas avalan nuestra cocina casera.</p>
+      <div class="hero-stars">
+        <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span>
+        <span class="hero-rating-text">4.8 · 4.000+ reseñas Google</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#reservas" class="btn btn-primary" id="heroReservaBtn">Reservar Mesa</a>
+        <a href="#menu" class="btn btn-secondary">Ver Menú</a>
+      </div>
+      <div class="hero-info-strip">
+        <div class="info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Carrer de la Previsió, 4 · Palma</span>
+        </div>
+        <div class="info-divider"></div>
+        <div class="info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Lun–Sáb: 13:00 – 16:00 · 20:00 – 23:30</span>
+        </div>
+        <div class="info-divider"></div>
+        <div class="info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.07 3.42 2 2 0 0 1 3.04 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.16a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          <span>+34 971 71 06 70</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" id="heroScroll">
+      <span>Descubre más</span>
+      <div class="scroll-arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BAND ========== -->
+  <section class="stats-band">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-number" data-target="4000">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Reseñas en Google</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="48">0</span><span class="stat-suffix">/50</span>
+        <span class="stat-label">Puntuación media</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="30">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Años de tradición</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="10">0</span><span class="stat-suffix">€</span>
+        <span class="stat-label">Menú del día desde</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NOSOTROS ========== -->
+  <section id="nosotros" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag">Nuestra Historia</span>
+          <h2 class="section-title">Un rincón auténtico<br />en el corazón de Palma</h2>
+          <p class="about-desc">En <strong>Casa Julio</strong> llevamos décadas cuidando cada plato como si fuera el primero. Ubicados a pasos del Ayuntamiento y la Plaza de Santa Eulalia, somos el restaurante de referencia para quienes buscan cocina mallorquina honesta, con raciones generosas y precios que no te rompen el bolsillo.</p>
+          <p class="about-desc">Nuestro equipo, liderado con pasión y cariño, recibe a diario a mallorquines, visitantes y turistas de todo el mundo que repiten temporada tras temporada. La base de toda nuestra cocina: producto local, recetas tradicionales y mucho amor.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🫒</div>
+              <div>
+                <strong>Producto local</strong>
+                <span>Ingredientes frescos de Mallorca</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">👨‍🍳</div>
+              <div>
+                <strong>Cocina casera</strong>
+                <span>Recetas tradicionales mallorquinas</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">💰</div>
+              <div>
+                <strong>Precio justo</strong>
+                <span>Menú del día desde 10€</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <img src="food.png" alt="Platos tradicionales de Casa Julio" class="about-img" />
+            <div class="about-badge-float">
+              <span class="badge-number">4.8</span>
+              <span class="badge-stars">★★★★★</span>
+              <span class="badge-text">Google Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENÚ ========== -->
+  <section id="menu" class="menu-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lo que ofrecemos</span>
+        <h2 class="section-title">Nuestro Menú</h2>
+        <p class="section-subtitle">Platos de toda la vida, elaborados con el cariño de siempre.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-tab="menu-dia">Menú del Día</button>
+        <button class="menu-tab" data-tab="especialidades">Especialidades</button>
+        <button class="menu-tab" data-tab="tapas">Tapas & Raciones</button>
+        <button class="menu-tab" data-tab="postres">Postres</button>
+      </div>
+
+      <div class="menu-panels">
+
+        <!-- Menú del Día -->
+        <div class="menu-panel active" id="menu-dia">
+          <div class="menu-intro-card">
+            <div class="menu-intro-text">
+              <h3>Menú del Día</h3>
+              <p>Primer plato + Segundo plato + Pan + Postre o Café + Bebida (agua, vino o gaseosa)</p>
+            </div>
+            <div class="menu-prices">
+              <div class="price-option">
+                <span class="price-val">10€</span>
+                <span class="price-desc">Sin bebida</span>
+              </div>
+              <div class="price-option featured">
+                <span class="price-val">16€</span>
+                <span class="price-desc">Completo</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-cols">
+            <div class="menu-col">
+              <h4 class="col-title">Primeros</h4>
+              <ul class="dish-list">
+                <li class="dish-item"><span class="dish-name">Ensalada mixta</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Arroz brut</span><span class="dish-tag">✦ Estrella</span></li>
+                <li class="dish-item"><span class="dish-name">Sopa del día</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Verduras a la plancha</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Pasta del día</span><span class="dish-dot"></span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="col-title">Segundos</h4>
+              <ul class="dish-list">
+                <li class="dish-item"><span class="dish-name">Frito mallorquín</span><span class="dish-tag">✦ Estrella</span></li>
+                <li class="dish-item"><span class="dish-name">Sepia a la plancha</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Escalope Cordón Bleu</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Pollo al horno</span><span class="dish-dot"></span></li>
+                <li class="dish-item"><span class="dish-name">Pescado del día</span><span class="dish-dot"></span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Especialidades -->
+        <div class="menu-panel" id="especialidades">
+          <div class="specialty-grid">
+            <div class="specialty-card">
+              <div class="specialty-emoji">🍚</div>
+              <h4>Arroz Brut</h4>
+              <p>El arroz más mallorquín que existe. Caldo oscuro, carne de cerdo, butifarrón y setas. Alma de la isla en cada cucharada.</p>
+              <span class="specialty-price">Desde 9€</span>
+            </div>
+            <div class="specialty-card featured-card">
+              <div class="specialty-ribbon">Más Pedido</div>
+              <div class="specialty-emoji">🍳</div>
+              <h4>Frito Mallorquín</h4>
+              <p>Menudillos de cordero, patatas, pimientos y hierbas aromáticas. Tierno, sabroso y profundamente mallorquín.</p>
+              <span class="specialty-price">Desde 10€</span>
+            </div>
+            <div class="specialty-card">
+              <div class="specialty-emoji">🦐</div>
+              <h4>Gambas al Ajillo</h4>
+              <p>Gambas frescas salteadas en aceite de oliva virgen extra con ajo y guindilla. Un clásico que nunca falla.</p>
+              <span class="specialty-price">Desde 11€</span>
+            </div>
+            <div class="specialty-card">
+              <div class="specialty-emoji">🍞</div>
+              <h4>Pa amb Oli</h4>
+              <p>La tapa mallorquina por excelencia. Pan de pueblo frotado con tomate, aceite de oliva y sal. Con embutido a elegir.</p>
+              <span class="specialty-price">Desde 5€</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tapas -->
+        <div class="menu-panel" id="tapas">
+          <div class="tapas-grid">
+            <div class="tapa-row"><span class="tapa-name">Patatas bravas</span><span class="tapa-price">5€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Croquetas caseras (6 uds)</span><span class="tapa-price">7€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Calamares a la romana</span><span class="tapa-price">8€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Gambas al ajillo</span><span class="tapa-price">11€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Patatas con sepia</span><span class="tapa-price">9€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Ensaladilla rusa</span><span class="tapa-price">6€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Champiñones al ajillo</span><span class="tapa-price">7€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Tabla de embutidos mallorquines</span><span class="tapa-price">12€</span></div>
+          </div>
+        </div>
+
+        <!-- Postres -->
+        <div class="menu-panel" id="postres">
+          <div class="tapas-grid">
+            <div class="tapa-row"><span class="tapa-name">Flan casero</span><span class="tapa-price">3.50€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Pudín de caramelo</span><span class="tapa-price">3.50€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Helado de temporada</span><span class="tapa-price">3€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Ensaimada mallorquina</span><span class="tapa-price">4€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Fruta del tiempo</span><span class="tapa-price">2.50€</span></div>
+            <div class="tapa-row"><span class="tapa-name">Café solo o con leche</span><span class="tapa-price">1.50€</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERÍA ========== -->
+  <section id="galeria" class="gallery-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Imágenes</span>
+        <h2 class="section-title">Nuestra Galería</h2>
+        <p class="section-subtitle">Un vistazo a la experiencia Casa Julio.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large">
+          <img src="hero.png" alt="Interior restaurante Casa Julio" />
+          <div class="gallery-overlay"><span>Interior</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="food.png" alt="Platos mallorquines" />
+          <div class="gallery-overlay"><span>Nuestros platos</span></div>
+        </div>
+        <div class="gallery-item gallery-tall">
+          <img src="hero.png" alt="Ambiente del restaurante" style="object-position: right center;" />
+          <div class="gallery-overlay"><span>Ambiente</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="food.png" alt="Tapas y especialidades" style="object-position: bottom center;" />
+          <div class="gallery-overlay"><span>Tapas</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="hero.png" alt="Terraza exterior" style="object-position: left center;" />
+          <div class="gallery-overlay"><span>Sala principal</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESEÑAS ========== -->
+  <section id="resenas" class="reviews-section section">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag tag-light">Lo que dicen nuestros clientes</span>
+        <h2 class="section-title">Más de 4.000 reseñas<br />no pueden estar equivocadas</h2>
+        <div class="reviews-overall">
+          <div class="reviews-score">4.8</div>
+          <div class="reviews-meta">
+            <div class="reviews-stars-big">★★★★★</div>
+            <div class="reviews-platforms">
+              <span class="platform-badge google">Google ★ 8.7</span>
+              <span class="platform-badge ta">TripAdvisor ★ 8.0</span>
+              <span class="platform-badge rg">Restaurant Guru ★ 4.3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-slider" id="reviewsSlider">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"El menú del día es una barbaridad de bueno para lo que cuesta. El arroz brut es el mejor que he comido fuera de casa de mi abuela. ¡Volveré seguro!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">MJ</div>
+            <div>
+              <strong>María J.</strong>
+              <span>Google · hace 2 semanas</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Llevaba años buscando cocina mallorquina auténtica y por fin lo encontré. El personal es encantador, el precio increíble. Es el secreto mejor guardado de Palma."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AP</div>
+            <div>
+              <strong>Andreu P.</strong>
+              <span>TripAdvisor · hace 1 mes</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"We visited Casa Julio every day of our holiday in Mallorca. The frito mallorquín is absolutely amazing. Great value, friendly staff. Highly recommended!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SK</div>
+            <div>
+              <strong>Sarah K.</strong>
+              <span>Google · hace 3 semanas</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">"Hicimos cola casi 20 minutos pero mereció la pena. Las croquetas caseras son un vicio. El trato del personal, excelente. Precios muy razonables para el centro de Palma."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">LR</div>
+            <div>
+              <strong>Laura R.</strong>
+              <span>Restaurant Guru · hace 1 mes</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Sitio de toda la vida, comida de toda la vida. Sin pretensiones pero con un sabor que no encuentras en ningún restaurante moderno. Los locales saben lo que hacen."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">JP</div>
+            <div>
+              <strong>Joan P.</strong>
+              <span>Google · hace 2 meses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevReview" aria-label="Anterior reseña">&#8592;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextReview" aria-label="Siguiente reseña">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVAS ========== -->
+  <section id="reservas" class="reservas-section section">
+    <div class="container">
+      <div class="reservas-grid">
+        <div class="reservas-info">
+          <span class="section-tag">Reservas</span>
+          <h2 class="section-title">¿Nos visitas?<br />Reserva tu mesa</h2>
+          <p class="reservas-desc">Dado el éxito de nuestro restaurante, recomendamos reservar con antelación, especialmente en fines de semana y temporada alta.</p>
+          <div class="contact-details">
+            <a href="tel:+34971710670" class="contact-detail-item" id="phoneLink">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Teléfono</strong>
+                <span>+34 971 71 06 70</span>
+              </div>
+            </a>
+            <div class="contact-detail-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Dirección</strong>
+                <span>Carrer de la Previsió, 4<br />07001 Palma, Illes Balears</span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <strong>Horario</strong>
+                <span>Lunes a Sábado<br />13:00–16:00 · 20:00–23:30<br />Domingos cerrado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reservas-form-wrap">
+          <form class="reservas-form" id="reservaForm">
+            <h3>Solicitar Reserva</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" placeholder="+34 600 000 000" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" required />
+              </div>
+              <div class="form-group">
+                <label for="hora">Hora</label>
+                <select id="hora" required>
+                  <option value="">Selecciona hora</option>
+                  <optgroup label="Mediodía">
+                    <option>13:00</option><option>13:30</option>
+                    <option>14:00</option><option>14:30</option>
+                    <option>15:00</option>
+                  </optgroup>
+                  <optgroup label="Noche">
+                    <option>20:00</option><option>20:30</option>
+                    <option>21:00</option><option>21:30</option>
+                    <option>22:00</option><option>22:30</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="personas">Número de personas</label>
+              <div class="personas-selector">
+                <button type="button" class="pers-btn" id="persLess">−</button>
+                <span id="persCount">2</span>
+                <button type="button" class="pers-btn" id="persMore">+</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notas">Comentarios (opcional)</label>
+              <textarea id="notas" placeholder="Alergias, ocasión especial, preferencias de mesa…" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitReserva">Confirmar Reserva</button>
+            <p class="form-note">* Te contactaremos en menos de 24h para confirmar.</p>
+            <div class="form-success" id="formSuccess">
+              <span>✅</span>
+              <p>¡Reserva recibida! Te llamamos pronto para confirmar.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAPA ========== -->
+  <section id="contacto" class="map-section">
+    <div class="map-header">
+      <h2>¿Cómo llegar?</h2>
+      <p>Estamos en el corazón de Palma, a pasos del Ayuntamiento</p>
+      <a href="https://maps.google.com/?q=Carrer+de+la+Previsi%C3%B3,+4,+07001+Palma" target="_blank" rel="noopener" class="btn btn-primary" id="mapsBtn">Abrir en Google Maps</a>
+    </div>
+    <div class="map-embed">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2983.445!2d2.6502!3d39.5694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1297931c25ba3d77%3A0x5c655e60babeae23!2sRestaurante%20Casa%20Julio!5e0!3m2!1ses!2ses!4v1709648000000!5m2!1ses!2ses"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación Restaurante Casa Julio en Palma">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">Casa Julio</div>
+        <p class="footer-tagline">Cocina mallorquina auténtica<br />desde el corazón de Palma</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram" id="igLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" id="fbLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=Restaurante+Casa+Julio+Palma" class="social-link" aria-label="Google" target="_blank" rel="noopener" id="googleLink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#resenas">Reseñas</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>📍 Carrer de la Previsió, 4<br />07001 Palma, Illes Balears</p>
+        <p>📞 <a href="tel:+34971710670">+34 971 71 06 70</a></p>
+        <p>🕐 Lun–Sáb: 13:00–16:00 · 20:00–23:30</p>
+        <p>❌ Domingos cerrado</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Restaurante Casa Julio · Palma de Mallorca · Todos los derechos reservados</p>
+      <p class="footer-credit">Diseño web demo · Sin publicidad, sin distracciones.</p>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <a href="tel:+34971710670" class="floating-call" id="floatingCall" aria-label="Llamar al restaurante">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.07 3.42 2 2 0 0 1 3.04 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.16a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+    <span>Llamar</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
